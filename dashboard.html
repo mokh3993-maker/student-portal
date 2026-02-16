@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AOU Dashboard</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f3f4f6;
+}
+
+/* Navbar */
+.navbar{
+    background:#0b3b66;
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.menu span{
+    margin-right:20px;
+    cursor:pointer;
+}
+
+.profile{
+    background:#123f6b;
+    padding:8px 15px;
+    border-radius:20px;
+}
+
+/* Container */
+.container{
+    padding:40px;
+}
+
+/* Student Info */
+.student-info{
+    display:flex;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.info-left{
+    flex:2;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.info-right{
+    flex:1;
+    background:#0b3b66;
+    color:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+.services{
+    display:flex;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.service{
+    flex:1;
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    cursor:pointer;
+}
+
+.service:hover{
+    background:#0b3b66;
+    color:white;
+}
+
+.bottom{
+    display:flex;
+    gap:20px;
+}
+
+.box{
+    flex:1;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.logout{
+    margin-top:20px;
+    padding:10px 20px;
+    background:#0b3b66;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="menu">
+        <span><b>Home</b></span>
+        <span>Registration</span>
+        <span>Schedule</span>
+        <span>Grades</span>
+        <span>Financial</span>
+        <span>Other services</span>
+    </div>
+
+    <div class="profile">
+        23514494 | Abdelghafar Mohammed
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="student-info">
+        <div class="info-left">
+            <h3>Student Info</h3>
+            <p><strong>GPA:</strong> 1.24</p>
+            <p><strong>Academic Warning:</strong> 2</p>
+            <p><strong>Completed Hours:</strong> 15</p>
+        </div>
+
+        <div class="info-right">
+            <p><strong>Program:</strong> Business Administration</p>
+            <p><strong>Track:</strong> Marketing</p>
+            <p><strong>Center:</strong> Egypt</p>
+        </div>
+    </div>
+
+    <div class="services">
+        <div class="service">Registration</div>
+        <div class="service">Schedule</div>
+        <div class="service">Grades</div>
+        <div class="service">Financial</div>
+        <div class="service">LMS</div>
+        <div class="service">Other services</div>
+    </div>
+
+    <div class="bottom">
+        <div class="box">
+            <h3>AOU Announcements</h3>
+            <p>No Records Found</p>
+        </div>
+
+        <div class="box">
+            <h3>Quick Links</h3>
+            <p>Registration</p>
+            <p>Student Schedule</p>
+        </div>
+    </div>
+
+    <button class="logout" onclick="logout()">Logout</button>
+
+</div>
+
+<script>
+function logout(){
+    window.location.href="index.html";
+}
+</script>
+
+</body>
+</html>
